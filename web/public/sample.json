@@ -1,0 +1,20 @@
+{
+  "networks": [
+    {
+      "ssid": "Team-Staff",
+      "bssid": "02:00:00:00:01:01",
+      "channel": 36,
+      "band": "5 GHz",
+      "security": "WPA3 Personal",
+      "rssi": -48
+    },
+    {
+      "ssid": "Team-Guest",
+      "bssid": "02:00:00:00:01:02",
+      "channel": 6,
+      "band": "2.4 GHz",
+      "security": "Open",
+      "rssi": -64
+    }
+  ]
+}

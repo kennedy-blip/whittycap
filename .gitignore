@@ -2,3 +2,10 @@
 .vscode/
 build/
 store/
+node_modules/
+dist/
+.vercel/
+.env*
+playwright-report/
+test-results/
+.cache/

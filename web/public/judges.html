@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="Judge checklist for the Whittycap browser companion: verify a real connection, review an imported inventory, and inspect redacted evidence."
+    />
+    <title>Judge checklist · Whittycap</title>
+    <link rel="icon" href="/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/judges-assets/checklist.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap mast">
+        <a href="/"><img src="/mark.svg" alt="" width="34" height="34" />Whittycap</a
+        ><span>FIELD MANUAL / 01</span>
+      </div>
+    </header>
+    <main class="wrap">
+      <p class="eyebrow">SIGNAL CONSOLE &nbsp;/&nbsp; CONTEST HANDOFF</p>
+      <h1>Judge checklist</h1>
+      <p class="intro">
+        Test the browser companion in one console tab. Connection checks use a real HTTP request;
+        wireless records come from a file you choose. Nothing is preloaded.
+      </p>
+      <div class="actions">
+        <a class="primary" href="/#live" target="_blank" rel="noopener noreferrer"
+          >Open live console ↗</a
+        ><a href="/sample.json" download="whittycap-sample.json">Download sample JSON ↓</a>
+      </div>
+      <p class="note">
+        Use the fictional two-record download for a repeatable inventory test, or substitute an
+        inventory you are authorized to review. Checkmarks are personal notes, not a submitted
+        score.
+      </p>
+      <section aria-labelledby="path">
+        <p class="label">01 &nbsp;/&nbsp; LIVE MEASUREMENT</p>
+        <h2 id="path">Verify the browser-to-app path</h2>
+        <label
+          ><input type="checkbox" /><span
+            >In <b>Live</b>, pause automatic checks and select <b>Check now</b>. A new on-demand row
+            should show a timestamp, elapsed time, and an outcome. <b>Verified</b> requires the
+            expected marker, not just HTTP 200.</span
+          ></label
+        >
+        <label
+          ><input type="checkbox" /><span
+            >If testing a sign-in network you control, open the tab before switching to it. After
+            joining, measure <b>Before sign-in</b>, sign in normally in a separate tab if required,
+            then measure <b>After sign-in</b> in the original tab. On an ordinary connection both
+            may show Verified. <b>Export session</b> should include both observations. This tests
+            access to Whittycap only; a failure alone does not identify a captive portal.</span
+          ></label
+        >
+      </section>
+      <section aria-labelledby="inventory">
+        <p class="label">02 &nbsp;/&nbsp; LOCAL FILE ANALYSIS</p>
+        <h2 id="inventory">Review an inventory and its findings</h2>
+        <label
+          ><input type="checkbox" /><span
+            >Go to <b>Overview → Import snapshot</b>. Choose the downloaded sample and select
+            <b>Apply snapshot</b>. Expect <b>2 access points</b>, <b>1 modern encryption</b>,
+            <b>1 open finding</b>, and <b>−56 dBm</b> average signal. These are fixture values, not
+            nearby networks.</span
+          ></label
+        >
+        <label
+          ><input type="checkbox" /><span
+            >In <b>Networks</b>, search for <b>Team-Guest</b>. Inspect its record and
+            open-authentication finding. Mark it reviewed: the open count should drop to zero, but
+            its reported security mode must remain <b>Open</b>.</span
+          ></label
+        >
+        <label
+          ><input type="checkbox" /><span
+            >Select <b>Export report</b>. Expect numbered references such as <code>AP-02</code> and
+            a reviewed finding, but no SSIDs, BSSIDs, or source filename. Reload: the inventory
+            should be empty again.</span
+          ></label
+        >
+      </section>
+      <section class="scope" aria-labelledby="native">
+        <p class="label">03 &nbsp;/&nbsp; SOURCE REVIEW ONLY</p>
+        <h2 id="native">Original macOS component</h2>
+        <p>
+          The team’s Go and Swift implementation remains under <code>src/</code> in
+          <a
+            href="https://github.com/kennedy-blip/whittycap/tree/c484264f07d78321f806ed4b04dd96ba27df3330"
+            target="_blank"
+            rel="noopener noreferrer"
+            >the original project at revision <code>c484264</code></a
+          >, unchanged. A hosted browser check is not a hardware test of that code.
+        </p>
+        <p>
+          Vercel serves the web console, not the native CLI. It cannot access the judge’s Wi-Fi
+          adapter. Radio capture, network association, captive-portal bypass, client impersonation,
+          and password trials are not available from this link.
+        </p>
+      </section>
+    </main>
+    <footer class="wrap">WHITTYCAP &nbsp;/&nbsp; BROWSER COMPANION</footer>
+  </body>
+</html>
