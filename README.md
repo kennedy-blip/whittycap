@@ -2,6 +2,8 @@
 
 A browser-only connection monitor and wireless inventory reviewer. The landing page measures the **real HTTP path from the current browser to this instance of Whittycap**. No lab networks, signal values, or readings are generated at startup. Overview, Networks, and Findings stay empty until you import a snapshot.
 
+**Judges:** [Start with the checklist](https://whittycap-console.vercel.app/judges.html) or [open the live console](https://whittycap-console.vercel.app/). No account is needed. The checklist also identifies the unchanged native revision for separate source review.
+
 ## Run the contest build
 
 Requires Node.js **22.18+** and npm. From the repository root:

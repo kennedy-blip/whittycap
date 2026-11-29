@@ -1,8 +1,12 @@
 # Contest handoff
 
-The deployed console links to **`/judges.html`**, the short browser acceptance checklist. It works without JavaScript and distinguishes live measurements, imported records, and native source review.
+Start with the [public judge checklist](https://whittycap-console.vercel.app/judges.html), also linked from the [live console](https://whittycap-console.vercel.app/). It works without JavaScript and distinguishes live measurements, imported records, and native source review.
 
 **Scope for judges:** the delivered web console, real requests to its own fixed marker, local JSON input, and exported reports. No example inventory is loaded by default. Obtain explicit authorization before using any real inventory. Other Vercel tenants, the hosting provider, neighboring wireless networks, and the legacy native CLI are outside this scope.
+
+## Published revision
+
+On 2026-11-29 Vercel promoted web commit `8e4e1a011228e796a14e51939b80efb0bd17272c` to the production address above. An unauthenticated visit rendered the Live view and verified the fixed marker over HTTPS; the checklist, its stylesheet, and the two-record sample were also accessible. The [web CI run](https://github.com/kennedy-blip/whittycap/actions/runs/46243598868) passed. These checks are evidence for the browser companion, not a test of macOS radio functions.
 
 ## What the design protects
 
